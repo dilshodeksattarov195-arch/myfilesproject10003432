@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "sessionpender",
+        "uuid": 7320456,
+        "checksum": "4ymwj"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": true,
+        "mode": "production"
+    }
+}
